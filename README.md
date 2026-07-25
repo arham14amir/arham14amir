@@ -19,7 +19,7 @@
 - 🛰️ I build **autonomous mobile robots**: navigation, SLAM, and mobile manipulation in **ROS 2**
 - 🔧 Comfortable across the stack — **microcontrollers & firmware → ros2_control → Nav2/MoveIt autonomy → Gazebo simulation**
 - 🌱 Currently deepening **motion planning, sim-to-real, and reinforcement learning for manipulation**
-- 📫 Reach me: **bsso.cowlar@gmail.com**
+- 📫 Reach me: **arham.15amir@gmail.com**
 
 ---
 
